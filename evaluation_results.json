@@ -1,0 +1,968 @@
+{
+  "summary": {
+    "num_examples": 50,
+    "exact_match": 12.0,
+    "f1_score": 32.92633613119256,
+    "retrieval_accuracy_top1": 60.0,
+    "retrieval_accuracy_top3": 72.0,
+    "retrieval_accuracy_top5": 76.0,
+    "mean_reciprocal_rank": 0.6633333333333333
+  },
+  "results": [
+    {
+      "question": "In what country is Normandy located?",
+      "prediction": "Normandy was located in the former Frankish kingdom of Neustria, which was situated in France. It eventually extended west beyond the Seine. Based on the contexts, Normandy was part of France.",
+      "ground_truths": [
+        "France",
+        "France",
+        "France",
+        "France"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0689655172413793,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.023890972137451172,
+        "generation_time": 4.177069187164307
+      }
+    },
+    {
+      "question": "When were the Normans in Normandy?",
+      "prediction": "Based on the provided information, the Normans were in Normandy from the first half of the 10th century onwards. Initially, they were Norse raiders who agreed to swear fealty to King Charles III of West Francia. Over generations, they assimilated with the native Frankish and Roman-Gaulish populations, establishing the Duchy of Normandy around 911 through a treaty with Rollo. They continued to evolve and solidify their presence throughout the succeeding centuries.",
+      "ground_truths": [
+        "10th and 11th centuries",
+        "in the 10th and 11th centuries",
+        "10th and 11th centuries",
+        "10th and 11th centuries"
+      ],
+      "exact_match": false,
+      "f1_score": 0.11764705882352941,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.018563032150268555,
+        "generation_time": 1.6281545162200928
+      }
+    },
+    {
+      "question": "From which countries did the Norse originate?",
+      "prediction": "Based on the provided information, the Norse originated from Denmark, Norway, Iceland, and possibly Sweden and the Anglo-Danelaw (England).",
+      "ground_truths": [
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway"
+      ],
+      "exact_match": false,
+      "f1_score": 0.4,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 2,
+      "metadata": {
+        "retrieval_time": 0.023037433624267578,
+        "generation_time": 0.8051519393920898
+      }
+    },
+    {
+      "question": "Who was the Norse leader?",
+      "prediction": "Rollo was the Norse leader.",
+      "ground_truths": [
+        "Rollo",
+        "Rollo",
+        "Rollo",
+        "Rollo"
+      ],
+      "exact_match": false,
+      "f1_score": 0.4,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 4,
+      "metadata": {
+        "retrieval_time": 0.015415191650390625,
+        "generation_time": 0.566368579864502
+      }
+    },
+    {
+      "question": "What century did the Normans first gain their separate identity?",
+      "prediction": "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century.",
+      "ground_truths": [
+        "10th century",
+        "the first half of the 10th century",
+        "10th",
+        "10th"
+      ],
+      "exact_match": false,
+      "f1_score": 0.5,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01585674285888672,
+        "generation_time": 0.7615971565246582
+      }
+    },
+    {
+      "question": "Who was the duke in the battle of Hastings?",
+      "prediction": "Duke William II of Normandy.",
+      "ground_truths": [
+        "William the Conqueror",
+        "William the Conqueror",
+        "William the Conqueror"
+      ],
+      "exact_match": false,
+      "f1_score": 0.28571428571428575,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.012304544448852539,
+        "generation_time": 0.5758547782897949
+      }
+    },
+    {
+      "question": "Who ruled the duchy of Normandy",
+      "prediction": "Rollo, Duke William II of Normandy, and Richard I of Normandy all ruled the Duchy of Normandy.",
+      "ground_truths": [
+        "Richard I",
+        "Richard I",
+        "Richard I"
+      ],
+      "exact_match": false,
+      "f1_score": 0.2222222222222222,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 2,
+      "metadata": {
+        "retrieval_time": 0.018316984176635742,
+        "generation_time": 0.8317611217498779
+      }
+    },
+    {
+      "question": "What religion were the Normans",
+      "prediction": "Based on the provided information, the Normans initially came from Norse raiders and pirates and eventually assimilated into Catholic orthodoxy. They were also major participants in religious wars like the Reconquista and served as avid Crusaders.",
+      "ground_truths": [
+        "Catholic",
+        "Catholic orthodoxy",
+        "Catholic"
+      ],
+      "exact_match": false,
+      "f1_score": 0.1142857142857143,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 2,
+      "metadata": {
+        "retrieval_time": 0.02095770835876465,
+        "generation_time": 0.9828786849975586
+      }
+    },
+    {
+      "question": "What is the original meaning of the word Norman?",
+      "prediction": "Based on the provided information, the original meaning of the word Norman is “Norseman, Viking”. It comes from Old Low Franconian Nortmann “Northman” or directly from Old Norse Norðmaðr.",
+      "ground_truths": [
+        "Viking",
+        "Norseman, Viking",
+        "Norseman, Viking"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.018512487411499023,
+        "generation_time": 1.0541279315948486
+      }
+    },
+    {
+      "question": "When was the Latin version of the word Norman first recorded?",
+      "prediction": "Based on the provided information, the Latinized versions of the word Norman were recorded in Medieval Latin, 9th century.",
+      "ground_truths": [
+        "9th century",
+        "9th century",
+        "9th century"
+      ],
+      "exact_match": false,
+      "f1_score": 0.2222222222222222,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.022975683212280273,
+        "generation_time": 0.7890651226043701
+      }
+    },
+    {
+      "question": "When was the Duchy of Normandy founded?",
+      "prediction": "The Duchy of Normandy was established by the treaty of Saint-Clair-sur-Epte between King Charles III of West Francia and the Viking ruler Rollo in 911.",
+      "ground_truths": [
+        "911",
+        "911",
+        "911"
+      ],
+      "exact_match": false,
+      "f1_score": 0.08695652173913045,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01960897445678711,
+        "generation_time": 1.0379927158355713
+      }
+    },
+    {
+      "question": "Who did Rollo sign the treaty of Saint-Clair-sur-Epte with?",
+      "prediction": "King Charles III of West Francia and the famed Viking ruler Rollo.",
+      "ground_truths": [
+        "King Charles III",
+        "King Charles III",
+        "King Charles III"
+      ],
+      "exact_match": false,
+      "f1_score": 0.42857142857142855,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.020824193954467773,
+        "generation_time": 0.7405946254730225
+      }
+    },
+    {
+      "question": "What river originally bounded the Duchy",
+      "prediction": "The Rhine.",
+      "ground_truths": [
+        "Seine",
+        "Epte",
+        "Seine"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.018854856491088867,
+        "generation_time": 0.5754878520965576
+      }
+    },
+    {
+      "question": "Who upon arriving gave the original viking settlers a common identity?",
+      "prediction": "Rollo.",
+      "ground_truths": [
+        "Rollo",
+        "Rollo",
+        "Rollo"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.016180992126464844,
+        "generation_time": 0.5167350769042969
+      }
+    },
+    {
+      "question": "What was the Norman religion?",
+      "prediction": "Based on the provided information, the Normans initially exercised a “legendary religious zeal” and participated in religious wars like the Reconquista. They became “exponents of the Catholic orthodoxy” through assimilation and were famed for their “Christian piety.” However, their origins were rooted in Norse raiders, suggesting a complex evolution of religious beliefs. I don't know based on the provided information.",
+      "ground_truths": [
+        "Catholicism",
+        "Catholicism",
+        "Catholicism"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.016202211380004883,
+        "generation_time": 1.4080400466918945
+      }
+    },
+    {
+      "question": "What part of France were the Normans located?",
+      "prediction": "The Normans were situated in the northern part of present-day Upper Normandy down to the river Seine, and the Duchy of Normandy was established in the former Frankish kingdom of Neustria. They also controlled the territory roughly equivalent to the old province of Rouen.",
+      "ground_truths": [
+        "north",
+        "the north",
+        "north"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.01957535743713379,
+        "generation_time": 1.1770708560943604
+      }
+    },
+    {
+      "question": "What was one of the Norman's major exports?",
+      "prediction": "Fighting horsemen.",
+      "ground_truths": [
+        "fighting horsemen",
+        "fighting horsemen",
+        "fighting horsemen"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 2,
+      "metadata": {
+        "retrieval_time": 0.017032146453857422,
+        "generation_time": 0.4981532096862793
+      }
+    },
+    {
+      "question": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+      "prediction": "Based on the provided information, the Normans’ main enemies in Italy, the Byzantine Empire and Armenia were the Seljuk Turks, the Bulgars, and the Pechenegs.",
+      "ground_truths": [
+        "Seljuk Turks",
+        "the Pechenegs, the Bulgars, and especially the Seljuk Turks",
+        "the Seljuk Turks"
+      ],
+      "exact_match": false,
+      "f1_score": 0.39999999999999997,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.016696929931640625,
+        "generation_time": 0.9581398963928223
+      }
+    },
+    {
+      "question": "When did Herve serve as a Byzantine general?",
+      "prediction": "Based on the provided information, Hervé served as a Byzantine general in the 1050s.",
+      "ground_truths": [
+        "1050s",
+        "in the 1050s",
+        "in the 1050s"
+      ],
+      "exact_match": false,
+      "f1_score": 0.3076923076923077,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.020181894302368164,
+        "generation_time": 0.8188700675964355
+      }
+    },
+    {
+      "question": "When did Robert Crispin go up against the Turks?",
+      "prediction": "Robert Crispin led the Normans of Edessa against the Turks in the 1060s.",
+      "ground_truths": [
+        "1060s",
+        "In the 1060s",
+        "In the 1060s"
+      ],
+      "exact_match": false,
+      "f1_score": 0.33333333333333337,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.0156705379486084,
+        "generation_time": 0.71207594871521
+      }
+    },
+    {
+      "question": "Who ruined Roussel de Bailleul's plans for an independent state?",
+      "prediction": "I don't know based on the provided information.",
+      "ground_truths": [
+        "Alexius Komnenos",
+        "Alexius Komnenos",
+        "Alexius Komnenos"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.01628279685974121,
+        "generation_time": 0.667255163192749
+      }
+    },
+    {
+      "question": "What was the name of the Norman castle?",
+      "prediction": "Trim Castle and Dublin Castle.",
+      "ground_truths": [
+        "Afranji",
+        "Afranji",
+        "Afranji"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.015151739120483398,
+        "generation_time": 0.5948812961578369
+      }
+    },
+    {
+      "question": "Who was the leader when the Franks entered the Euphrates valley?",
+      "prediction": "Oursel was the leader when the Franks entered the upper Euphrates valley.",
+      "ground_truths": [
+        "Oursel",
+        "Oursel",
+        "Oursel"
+      ],
+      "exact_match": false,
+      "f1_score": 0.19999999999999998,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.015177488327026367,
+        "generation_time": 0.675469160079956
+      }
+    },
+    {
+      "question": "Who did the Normans team up with in Anatolia?",
+      "prediction": "Based on the provided information, the Normans teamed up with Turkish forces to aid in the destruction of the Armenian vassal-states of Sassoun and Taron in Anatolia. They also served with the Armenian state in Cilicia and the Taurus Mountains, and fought alongside the Byzantine duke of Antioch, Isaac Komnenos, at Malatya and Edessa.",
+      "ground_truths": [
+        "Turkish forces",
+        "Turkish forces",
+        "Turkish forces"
+      ],
+      "exact_match": false,
+      "f1_score": 0.08163265306122448,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01828765869140625,
+        "generation_time": 1.2954344749450684
+      }
+    },
+    {
+      "question": "What were the origins of the Raouliii family?",
+      "prediction": "The Raoulii were descended from an Italo-Norman named Raoul, according to Context 1.",
+      "ground_truths": [
+        "Norman mercenary",
+        "an Italo-Norman named Raoul",
+        "descended from an Italo-Norman named Raoul"
+      ],
+      "exact_match": false,
+      "f1_score": 0.625,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01478123664855957,
+        "generation_time": 0.7217328548431396
+      }
+    },
+    {
+      "question": "What was the name of the count of Apulia ",
+      "prediction": "Robert Guiscard",
+      "ground_truths": [
+        "Robert Guiscard",
+        "Robert Guiscard",
+        "Robert Guiscard"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.009327173233032227,
+        "generation_time": 0.5815784931182861
+      }
+    },
+    {
+      "question": "When did Dyrrachium  fall to the Normans?",
+      "prediction": "Dyrrachium fell to the Normans in 1185 and again in 1107.",
+      "ground_truths": [
+        "1082",
+        "February 1082",
+        "February 1082"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.01799631118774414,
+        "generation_time": 0.7837202548980713
+      }
+    },
+    {
+      "question": "How many men were in Robert's army?",
+      "prediction": "30,000 men",
+      "ground_truths": [
+        "30,000",
+        "30,000",
+        "30,000"
+      ],
+      "exact_match": false,
+      "f1_score": 0.6666666666666666,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.012739896774291992,
+        "generation_time": 0.6185047626495361
+      }
+    },
+    {
+      "question": "Where did the Normans and Byzantines sign the peace treaty?",
+      "prediction": "The peace treaty was signed in the city of Deabolis.",
+      "ground_truths": [
+        "Deabolis",
+        "Deabolis",
+        "Deabolis"
+      ],
+      "exact_match": false,
+      "f1_score": 0.2222222222222222,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 3,
+      "metadata": {
+        "retrieval_time": 0.013891935348510742,
+        "generation_time": 0.6532645225524902
+      }
+    },
+    {
+      "question": "Who was Robert's son?",
+      "prediction": "I don't know based on the provided information.",
+      "ground_truths": [
+        "Bohemond",
+        "Bohemond",
+        "Bohemond"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.014574766159057617,
+        "generation_time": 0.5983052253723145
+      }
+    },
+    {
+      "question": "What river was Petrela located by?",
+      "prediction": "Based on Context 1, Petrela was located at the banks of the river Deabolis.",
+      "ground_truths": [
+        "Deabolis",
+        "the river Deabolis",
+        "Deabolis"
+      ],
+      "exact_match": false,
+      "f1_score": 0.2857142857142857,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.015514373779296875,
+        "generation_time": 0.8090193271636963
+      }
+    },
+    {
+      "question": "When did the Normans attack Dyrrachium?",
+      "prediction": "Based on the provided contexts, the Normans attacked Dyrrachium in 1107 and 1185.",
+      "ground_truths": [
+        "1185",
+        "in 1185",
+        "1185"
+      ],
+      "exact_match": false,
+      "f1_score": 0.3076923076923077,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.017269134521484375,
+        "generation_time": 0.8428523540496826
+      }
+    },
+    {
+      "question": "What was the naval base called?",
+      "prediction": "Based on the provided information, the naval base was called Fort Caroline.",
+      "ground_truths": [
+        "Dyrrachium",
+        "Dyrrachium",
+        "Dyrrachium"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 4,
+      "metadata": {
+        "retrieval_time": 0.014502763748168945,
+        "generation_time": 0.6680960655212402
+      }
+    },
+    {
+      "question": "Where was Dyrrachium located?",
+      "prediction": "Dyrrachium was located at the mouth of the river Deabolis, near the Adriatic Sea. It was also located in the region of the Drachenfels (Siebengebirge) near Bonn at the Rhine.",
+      "ground_truths": [
+        "the Adriatic",
+        "the Adriatic",
+        "Adriatic"
+      ],
+      "exact_match": false,
+      "f1_score": 0.07999999999999999,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.014785289764404297,
+        "generation_time": 1.0407733917236328
+      }
+    },
+    {
+      "question": "Who did Emma Marry?",
+      "prediction": "King Ethelred II of England.",
+      "ground_truths": [
+        "King Ethelred II",
+        "Ethelred II",
+        "King Ethelred II"
+      ],
+      "exact_match": false,
+      "f1_score": 0.7499999999999999,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01551198959350586,
+        "generation_time": 0.6115264892578125
+      }
+    },
+    {
+      "question": "Who was Emma's brother?",
+      "prediction": "Based on Context 1, Emma was the sister of Duke Richard II of Normandy. The context doesn’t explicitly state who Emma’s brother was, but it implies he was Duke Richard II of Normandy.",
+      "ground_truths": [
+        "Duke Richard II",
+        "Duke Richard II",
+        "Duke Richard II"
+      ],
+      "exact_match": false,
+      "f1_score": 0.17647058823529413,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.014284133911132812,
+        "generation_time": 1.0039358139038086
+      }
+    },
+    {
+      "question": "To where did Ethelred flee?",
+      "prediction": "Normandy.",
+      "ground_truths": [
+        "Normandy",
+        "Normandy",
+        "Normandy"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.017060041427612305,
+        "generation_time": 0.4991421699523926
+      }
+    },
+    {
+      "question": "Who kicked Ethelred out?",
+      "prediction": "Sweyn Forkbeard",
+      "ground_truths": [
+        "Sweyn Forkbeard",
+        "Sweyn Forkbeard",
+        "Sweyn Forkbeard"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.016672849655151367,
+        "generation_time": 0.535841703414917
+      }
+    },
+    {
+      "question": "Who was Edward the Confessor's half-brother?",
+      "prediction": "Harthacnut was Edward the Confessor’s half-brother.",
+      "ground_truths": [
+        "Harthacnut",
+        "Harthacnut",
+        "Harthacnut"
+      ],
+      "exact_match": false,
+      "f1_score": 0.33333333333333337,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.02027583122253418,
+        "generation_time": 0.6822724342346191
+      }
+    },
+    {
+      "question": "When did Edward return?",
+      "prediction": "Edward the Confessor returned in 1041.",
+      "ground_truths": [
+        "1041",
+        "in 1041",
+        "1041"
+      ],
+      "exact_match": false,
+      "f1_score": 0.5714285714285715,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01675701141357422,
+        "generation_time": 0.6037647724151611
+      }
+    },
+    {
+      "question": "Who did Edward make archbishop of Canterbury?",
+      "prediction": "Robert of Jumièges",
+      "ground_truths": [
+        "Robert of Jumièges",
+        "Robert of Jumièges",
+        "Robert of Jumièges"
+      ],
+      "exact_match": true,
+      "f1_score": 1.0,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01600337028503418,
+        "generation_time": 0.49349308013916016
+      }
+    },
+    {
+      "question": "Where did Harold II die?",
+      "prediction": "Based on the provided information, Harold II died at the Battle of Hastings.",
+      "ground_truths": [
+        "Battle of Hastings",
+        "the Battle of Hastings",
+        "at the Battle of Hastings"
+      ],
+      "exact_match": false,
+      "f1_score": 0.5333333333333333,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.019812822341918945,
+        "generation_time": 0.7024474143981934
+      }
+    },
+    {
+      "question": "Who killed Harold II? ",
+      "prediction": "Duke William II of Normandy.",
+      "ground_truths": [
+        "William II",
+        "Duke William II",
+        "Duke William II"
+      ],
+      "exact_match": false,
+      "f1_score": 0.7499999999999999,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.015532970428466797,
+        "generation_time": 0.512056827545166
+      }
+    },
+    {
+      "question": "When was the Battle of Hastings?",
+      "prediction": "In 1066. Based on Context 1.",
+      "ground_truths": [
+        "1066",
+        "In 1066",
+        "1066"
+      ],
+      "exact_match": false,
+      "f1_score": 0.5,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.015587568283081055,
+        "generation_time": 0.57303786277771
+      }
+    },
+    {
+      "question": "Who was the ruling class ahead of the Normans?",
+      "prediction": "The Anglo-Saxons. Context 3 states that the invading Normans and their descendants replaced the Anglo-Saxons as the ruling class of England.",
+      "ground_truths": [
+        "Anglo-Saxons",
+        "the Anglo-Saxons",
+        "Anglo-Saxons"
+      ],
+      "exact_match": false,
+      "f1_score": 0.1111111111111111,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 3,
+      "metadata": {
+        "retrieval_time": 0.02077031135559082,
+        "generation_time": 0.9018604755401611
+      }
+    },
+    {
+      "question": "What was the Anglo-Norman language's final form?",
+      "prediction": "Based on the provided information, the Anglo-Norman language evolved into Modern English.",
+      "ground_truths": [
+        "Modern English",
+        "Modern English",
+        "Modern English"
+      ],
+      "exact_match": false,
+      "f1_score": 0.33333333333333337,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.019487380981445312,
+        "generation_time": 0.702073335647583
+      }
+    },
+    {
+      "question": "In what year did the Norman's invade at Bannow Bay?",
+      "prediction": "I don't know based on the provided information.",
+      "ground_truths": [
+        "1169",
+        "1169",
+        "1169"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.017497539520263672,
+        "generation_time": 0.567732572555542
+      }
+    },
+    {
+      "question": "What country did the Normans invade in 1169?",
+      "prediction": "I don't know based on the provided information.",
+      "ground_truths": [
+        "Ireland",
+        "Ireland",
+        "Ireland"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.01566004753112793,
+        "generation_time": 0.6583123207092285
+      }
+    },
+    {
+      "question": "What culture did the Normans combine with in Ireland?",
+      "prediction": "Based on the provided information, the Normans combined with Irish culture in Ireland. Specifically, they intermixed with Irish culture, borrowing from each other’s language, culture, and outlook. Their descendants can still be recognized by their surnames, such as French, Roche, Devereux, and others.",
+      "ground_truths": [
+        "Irish",
+        "Irish",
+        "Irish"
+      ],
+      "exact_match": false,
+      "f1_score": 0.047619047619047616,
+      "retrieval_accuracy_top1": true,
+      "retrieval_accuracy_top3": true,
+      "retrieval_accuracy_top5": true,
+      "retrieval_rank": 1,
+      "metadata": {
+        "retrieval_time": 0.01943373680114746,
+        "generation_time": 1.271327257156372
+      }
+    },
+    {
+      "question": "Who was Margaret's brother?",
+      "prediction": "I don't know based on the provided information.",
+      "ground_truths": [
+        "Edgar",
+        "Edgar",
+        "Edgar Atheling"
+      ],
+      "exact_match": false,
+      "f1_score": 0.0,
+      "retrieval_accuracy_top1": false,
+      "retrieval_accuracy_top3": false,
+      "retrieval_accuracy_top5": false,
+      "retrieval_rank": -1,
+      "metadata": {
+        "retrieval_time": 0.013431549072265625,
+        "generation_time": 0.639782190322876
+      }
+    }
+  ]
+}
